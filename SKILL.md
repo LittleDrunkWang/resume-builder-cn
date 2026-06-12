@@ -62,6 +62,8 @@ Start by reading only the rule files needed for the classified request:
   [references/resume_writing_rules.md](references/resume_writing_rules.md);
 - students/researchers:
   [references/student_academic_rules.md](references/student_academic_rules.md);
+- publications and patents:
+  [references/publications_and_patents_rules.md](references/publications_and_patents_rules.md);
 - experienced candidates/career changers:
   [references/experienced_candidate_rules.md](references/experienced_candidate_rules.md);
 - targeted applications: [references/job_source_rules.md](references/job_source_rules.md),
@@ -226,6 +228,10 @@ needs a discipline-specific institutional format that has not been supplied.
   researched role evidence.
 - Ask one coherent topic group at a time unless the user requests a form.
 - Preserve accurate technical terminology and publication status.
+- For publications and patents, preserve exact authorship role, author/inventor order,
+  status, DOI/patent number, journal/venue, partition/quartile, and verification
+  source. Never upgrade unpublished, submitted, under-review, accepted, or
+  patent-application status without evidence.
 - Use `action + task + method/tool + result/impact` for experience bullets.
 - Generate HTML as the primary editable, printable resume; generate Markdown when
   requested or useful for review; generate PDF only when requested or clearly needed.
@@ -290,6 +296,21 @@ Collect principal work activities, expected outputs, stakeholders, mandatory and
 preferred skills, methods, tools, standards, seniority, and logistical constraints.
 Separate explicit requirements, tentative requirements, and generic market signals.
 
+### 3a. Complete publication and patent metadata when needed
+
+When the user provides incomplete publication or patent information and the
+information is relevant to the resume, search online to complete verifiable metadata.
+
+For publications, search by DOI, exact title, title + first author, journal + year +
+author, or publisher/Crossref/PubMed/Web of Science records when accessible.
+
+For patents, search by application number, publication number, grant number, exact
+title, inventor + title keywords, CNIPA, Google Patents, WIPO PATENTSCOPE, USPTO, or
+other official patent databases.
+
+Only complete fields supported by sources. If sources conflict, preserve the conflict
+and mark the field `需用户确认`.
+
 ### 4. Evaluate fit and select evidence
 
 Normalize sources and extract requirements using the module schemas. Convert the
@@ -334,6 +355,17 @@ Create a traceability record for every key final bullet using
 - For research projects, structure bullets around research aim, experimental or
   computational strategy, personal contribution, key methods/instruments/datasets/models,
   output, and relevance to the target role.
+
+For publications and patents, follow
+[references/publications_and_patents_rules.md](references/publications_and_patents_rules.md).
+Rank first-author and co-first-author outputs by target-role relevance before
+collaborative outputs. Rank collaborative papers by relevance after first-author/
+co-first-author work. Use CAS journal partition for Chinese resumes when available,
+and JCR quartile for English resumes when available. For unpublished work, label
+status precisely as `手稿准备中`, `投稿待审中`, `同行评审中`, or `已接收`. If publication
+or patent metadata is incomplete, perform online lookup when enough identifying
+information is provided, and mark unresolved fields as `待补充` or `需用户确认`.
+
 - Experienced candidates: emphasize recent relevant roles, results, scope, tools,
   collaboration, leadership, and quantified impact.
 - Career changers: foreground transferable capabilities and adjacent evidence without

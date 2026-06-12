@@ -41,6 +41,37 @@ A resume deliverable passes quality review only when all required gates are sati
   sensitive personal information, and unsupported accepted/submitted/in-preparation
   publications.
 
+## Publications and Patents
+
+- First-author and co-first-author publications are ranked before collaborative papers
+  when relevant to the target role.
+- Within the same authorship tier, publications are ranked by target-role relevance.
+- Collaborative papers are ranked after first-author/co-first-author papers unless
+  they are uniquely relevant to a high-priority role requirement.
+- Publication format is consistent across the resume.
+- Authorship role is explicit when it affects evaluation: first author, co-first
+  author, corresponding author, co-author.
+- Publication status is precise: `已发表`, `已接收`, `同行评审中`, `投稿待审中`,
+  `手稿准备中`, `预印本`, or `需用户确认`.
+- English publication status is precise: `Published`, `Accepted`,
+  `Under peer review`, `Submitted, pending editorial screening`,
+  `Manuscript in preparation`, `Preprint`, or `Needs user confirmation`.
+- Chinese resumes use CAS journal partition when available and relevant.
+- English resumes use JCR quartile when available and relevant.
+- CAS/JCR information is verifiable and includes the system, edition/year, applicable
+  category, source, and access date, or is marked `待确认`.
+- CAS/JCR partition data is never filled from memory, journal reputation, impact
+  factor, or an impression of the journal.
+- Unpublished manuscripts are not described as published, accepted, or under review
+  unless supported.
+- Patent applications are not described as granted patents unless grant information
+  is verified.
+- Missing DOI, author order, journal, year, patent number, legal status, or
+  partition/quartile is marked `待补充` or `需用户确认`.
+- Online-completed publication or patent fields are supported by source records.
+- Examples and templates do not contain user-related private publication, patent,
+  institution, collaborator, or manuscript information.
+
 ## Targeting
 
 - Exact role was researched online or clearly marked as a proxy analysis.
