@@ -1,0 +1,42 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local smoke-test output
+.smoke-test/
+smoke-test-output/
+
+# Candidate data and generated application artifacts
+career-master-profile.*
+candidate-profile.*
+candidate-evidence.*
+job-application-record*
+generated-resume*
+targeted-resume*
+resume-output/
+private/
+personal-data/
+
+# High-risk document formats should not be committed to this repository
+*.pdf
+*.doc
+*.docx
+*.rtf
+*.odt
+*.pages
+*.key
+*.numbers
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.7z
+*.rar
+

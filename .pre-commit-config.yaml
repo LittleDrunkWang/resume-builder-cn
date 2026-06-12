@@ -1,0 +1,14 @@
+repos:
+  - repo: local
+    hooks:
+      - id: resume-builder-cn-privacy-scan
+        name: resume-builder-cn privacy scan
+        entry: python3 scripts/scan_sensitive_data.py --root .
+        language: system
+        pass_filenames: false
+      - id: resume-builder-cn-skill-validation
+        name: resume-builder-cn skill validation
+        entry: python3 scripts/validate_skill.py .
+        language: system
+        pass_filenames: false
+
